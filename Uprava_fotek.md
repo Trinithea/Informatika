@@ -95,9 +95,7 @@ V GIMPu je hlavní parametr **Strength (Síla)**.
 Ztmaví nebo zesvětlí okraje snímku, čímž zvýrazní hlavní motiv uprostřed.
 
 **Doporučení:**
-- Radius: 0.8 – 1.2  
-- Softness: 0.5 – 0.8  
-- Darkness: –0.2 až –0.5  
+- pozor na černé rohy
 - Vinětaci používej střídmě – silný efekt působí amatérsky.
 
 ---
